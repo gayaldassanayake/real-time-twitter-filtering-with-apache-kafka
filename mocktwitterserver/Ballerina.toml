@@ -1,0 +1,8 @@
+[package]
+org = "gayaldassanayake"
+name = "mocktwitterserver"
+version = "0.1.0"
+title = "MockTwitterServer"
+
+[build-options]
+sticky = true

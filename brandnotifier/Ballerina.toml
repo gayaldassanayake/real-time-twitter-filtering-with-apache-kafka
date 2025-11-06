@@ -1,0 +1,8 @@
+[package]
+org = "gayaldassanayake"
+name = "brandnotifier"
+version = "0.1.0"
+title = "BrandNotifier"
+
+[build-options]
+sticky = true

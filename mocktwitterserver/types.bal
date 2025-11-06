@@ -1,0 +1,25 @@
+
+type PublicMetrics record {|
+    int followers_count;
+    int following_count;
+    int tweet_count;
+    int listed_count;
+|};
+
+type User record {|
+    int id;
+    string name;
+    string screen_name;
+    string location;
+    string url;
+    string description;
+    PublicMetrics public_metrics;
+|};
+
+type Tweet record {|
+    string created_at;
+    int id;
+    string text;
+    User user;
+|};
+

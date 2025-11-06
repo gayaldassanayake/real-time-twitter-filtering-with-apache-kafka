@@ -1,0 +1,8 @@
+[package]
+org = "gayaldassanayake"
+name = "twitterproducer"
+version = "0.1.0"
+title = "TwitterProducer"
+
+[build-options]
+sticky = true
